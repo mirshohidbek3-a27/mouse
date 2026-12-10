@@ -1,0 +1,7 @@
+window.MZ_TRANSLATIONS={
+uz:{home:"Bosh sahifa",products:"Mahsulotlar",categories:"Kategoriyalar",about:"Biz haqimizda",contact:"Aloqa",login:"Kirish",shopNow:"Xarid qilish",explore:"Kategoriyalarni ko‘rish",searchPlaceholder:"Sichqoncha nomini qidiring..."},
+uzc:{home:"Бош саҳифа",products:"Маҳсулотлар",categories:"Категориялар",about:"Биз ҳақимизда",contact:"Алоқа",login:"Кириш",shopNow:"Харид қилиш",explore:"Категорияларни кўриш",searchPlaceholder:"Сичқонча номини қидиринг..."},
+ru:{home:"Главная",products:"Товары",categories:"Категории",about:"О нас",contact:"Контакты",login:"Войти",shopNow:"Купить",explore:"Смотреть категории",searchPlaceholder:"Поиск мыши..."},
+en:{home:"Home",products:"Products",categories:"Categories",about:"About us",contact:"Contact",login:"Sign in",shopNow:"Shop now",explore:"Explore categories",searchPlaceholder:"Search a mouse..."}
+};
+window.applyLanguage=function(lang){const d=MZ_TRANSLATIONS[lang]||MZ_TRANSLATIONS.uz;document.documentElement.lang=lang;document.querySelectorAll("[data-i18n]").forEach(el=>{const k=el.dataset.i18n;if(d[k])el.textContent=d[k]});document.querySelectorAll("[data-i18n-placeholder]").forEach(el=>{const k=el.dataset.i18nPlaceholder;if(d[k])el.placeholder=d[k]});localStorage.setItem("mz-language",lang)};
